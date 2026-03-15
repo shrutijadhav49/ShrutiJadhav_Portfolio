@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shruti Jadhav | Data Analyst</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER / HERO ================= -->
+<div id="header">
+    <div class="container">
+        <nav>
+            <div class="brand-name">SJ <span>| Data Analyst</span></div>
+            <ul id="sidemenu">
+                <li><a href="#header" onclick="closemenu()">Home</a></li>
+                <li><a href="#about" onclick="closemenu()">About</a></li>
+                <li><a href="#skills" onclick="closemenu()">Skills</a></li>
+                <li><a href="#education" onclick="closemenu()">Education</a></li>
+                <li><a href="#portfolio" onclick="closemenu()">Projects</a></li>
+                <li><a href="#contact" onclick="closemenu()">Let's Connect</a></li>
+                <li><i class="fa-solid fa-xmark" onclick="closemenu()"></i></li>
+            </ul>
+            <i class="fa-solid fa-bars menu-icon" onclick="openmenu()"></i>
+        </nav>
+
+        <section id="home" class="hero">
+            <div class="hero-left">
+                <h1>Hi, I'm <span>Shruti Jadhav</span></h1>
+                <h2>Aspiring Data Analyst</h2>
+                <h2><span id="changing-text"></span></h2>
+                <p>
+                    I convert raw data into actionable insights, building dashboards and
+                    visualizations using Python, R, SQL, Tableau, Excel and Power BI.
+                    I design interactive dashboards, reports, and visualizations to monitor KPIs,
+                    uncover trends, and support strategic, data-driven decisions.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn-primary"><i class="fa-solid fa-eye"></i> View Projects</a>
+                    <a href="SJ_Resume.pdf" download class="btn-secondary"><i class="fa-solid fa-download"></i> Resume</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="profile-wrapper">
+                    <img src="Profile_image.png" alt="Shruti Jadhav">
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<div id="about">
+    <div class="container">
+        <h1 class="sub-title">About Me</h1>
+        <div class="about-grid">
+            <!-- Left: Text -->
+            <div class="about-left-text">
+                <p>I'm <strong>Shruti Jadhav</strong>, a <strong>Data Analyst & Business Intelligence Enthusiast</strong>. I am currently pursuing my <strong>Third Year of BBA – Computer Applications</strong> at <strong>Sarhad College of ACS, Pune</strong>.</p>
+                <p>I have a strong passion for <strong>BI & Analytics</strong>. I focus on data cleaning, visualization, and interpretation to help organizations understand performance metrics, identify opportunities, and optimize processes.</p>
+                <p>I am a curious and motivated learner, always eager to enhance my skills in Data Science, Analytics, and BI solutions. My goal is to bridge the gap between technical data insights and business decision-making.</p>
+
+                <div class="about-info-boxes">
+                    <div class="info-box"><i class="fa-solid fa-graduation-cap"></i><div class="info-text"><strong>College:</strong> Sarhad College of ACS, Pune</div></div>
+                    <div class="info-box"><i class="fa-solid fa-bullseye"></i><div class="info-text"><strong>Focus:</strong> BI & Analytics</div></div>
+                    <div class="info-box"><i class="fa-solid fa-language"></i><div class="info-text"><strong>Languages:</strong> English, Hindi, Marathi</div></div>
+                    <div class="info-box"><i class="fa-solid fa-laptop-code"></i><div class="info-text"><strong>Tech:</strong> SQL, Python, R</div></div>
+                </div>
+
+                <div class="about-buttons">
+                    <a href="SJ_Resume.pdf" download class="btn-secondary"><i class="fa-solid fa-download"></i> Resume</a>
+                    <div class="social-buttons-group">
+                        <a href="https://www.linkedin.com/in/shruti-jadhav-b981a7308" target="_blank" class="social-btn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/shrutijadhav49" target="_blank" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://wa.me/918468958549" target="_blank" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Data Shapes -->
+            <div class="data-shapes">
+                <div class="shape-pair">
+                    <div class="shape circle">
+                        <i class="fa-solid fa-database"></i>
+                        <span>Understand<br>Data Source</span>
+                    </div>
+                    <div class="shape hex">
+                        <i class="fa-solid fa-broom"></i>
+                        <span>Clean &<br>Validate Data</span>
+                    </div>
+                </div>
+                <div class="shape-pair">
+                    <div class="shape rounded">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Identify Trends<br>& Patterns</span>
+                    </div>
+                    <div class="shape circle">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <span>Turn Insights<br>into Decisions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ================= SKILLS ================= -->
+<div id="skills">
+    <div class="container">
+        <h1 class="sub-title">Tools & Skills</h1>
+        <div class="skills-row">
+            <!-- Left: Tools -->
+            <div class="skills-left">
+                <h2>Tools & Technologies</h2>
+                <div class="tools-icons">
+                    <a href="#" class="tool-item" title="Jupyter Notebook"><i class="fa-solid fa-book-open"></i><p>Jupyter</p></a>
+                    <a href="#" class="tool-item" title="VS Code"><i class="fa-solid fa-laptop-code"></i><p>VS Code</p></a>
+                    <a href="#" class="tool-item" title="HTML5"><i class="fa-brands fa-html5"></i><p>HTML5</p></a>
+                    <a href="#" class="tool-item" title="CSS3"><i class="fa-brands fa-css3-alt"></i><p>CSS3</p></a>
+                    <a href="#" class="tool-item" title="JavaScript"><i class="fa-brands fa-js"></i><p>JavaScript</p></a>
+                    <a href="#" class="tool-item" title="Java"><i class="fa-brands fa-java"></i><p>Java</p></a>
+                    <a href="#" class="tool-item" title="C++"><i class="fa-solid fa-code"></i><p>C++</p></a>
+                    <a href="#" class="tool-item" title="PHP"><i class="fa-brands fa-php"></i><p>PHP</p></a>
+                </div>
+            </div>
+            <!-- Right: Skill Boxes -->
+            <div class="skills-right">
+                <div class="skill-box">
+                    <h3>Data Analysis</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Excel</div>
+                        <div class="skill-item">SQL</div>
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">R</div>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <h3>Data Visualization</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Power BI</div>
+                        <div class="skill-item">Tableau</div>
+                        <div class="skill-item">Charts & KPIs</div>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <h3>Database & Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">MySQL</div>
+                        <div class="skill-item">GitHub</div>
+                        <div class="skill-item">Jupyter Notebook</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ================= EDUCATION ================= -->
+<div id="education">
+    <div class="container">
+        <h1 class="sub-title">Education</h1>
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h2>Bachelor of Computer Application (BCA)</h2>
+                    <p>Expected Graduation - 2026</p>
+                    <p>Sarhad College of ACS, Pune</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h2>Higher Secondary Certificate</h2>
+                    <p>Kisan Veer Mahavidyalaya, Wai</p>
+                    <p>2021–2023</p>
+                    <div class="percentage-circle">75.50% – First Class</div>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h2>Secondary School Certificate</h2>
+                    <p>Hill Range High School, Bhilar</p>
+                    <p>2020–2021</p>
+                    <div class="percentage-circle">83.40% – First Class</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ================= PROJECTS ================= -->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="Product_sales.png" alt="Product Sales Dashboard">
+                    <div class="project-overlay">
+                        <a href="Files/Product_Data.pbix" download class="project-btn">Live Dashboard</a>
+                        <a href="https://github.com/shrutijadhav49/product-sales-analysis" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                    </div>
+                </div>
+                <div class="project-tag">SALES ANALYTICS</div>
+                <h2>Super-Market Products Sales Analysis</h2>
+                <div class="project-tools">
+                    <span class="tool-badge">Excel</span>
+                    <span class="tool-badge">Power BI</span>
+                    <span class="tool-badge">SQL</span>
+                    <span class="tool-badge">Python</span>
+                </div>
+                <p>Examines revenue changes over time, identifies high-performing categories, and highlights customer purchasing behavior using KPIs to evaluate profitability and seasonal trends.</p>
+                <ul>
+                    <li>✔ Sales & Profit KPIs</li>
+                    <li>✔ Category & City Analysis</li>
+                    <li>✔ Interactive Dashboard</li>
+                </ul>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="Student_Result.png" alt="Student Result Management">
+                    <div class="project-overlay">
+                        <a href="Files/SRMS_Project_Data.pbix" download class="project-btn">Live Dashboard</a>
+                        <a href="https://github.com/shrutijadhav49/Student_Result_Management_System" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                    </div>
+                </div>
+                <div class="project-tag">EDUCATION ANALYTICS</div>
+                <h2>Student Result Management System</h2>
+                <div class="project-tools">
+                    <span class="tool-badge">SQL</span>
+                    <span class="tool-badge">Power BI</span>
+                    <span class="tool-badge">Excel</span>
+                    <span class="tool-badge">Python</span>
+                </div>
+                <p>Provides a centralized view of student results with comparisons across subjects and performance levels, identifying trends and overall academic outcomes.</p>
+                <ul>
+                    <li>✔ Student Performance</li>
+                    <li>✔ Subject-wise Analysis</li>
+                    <li>✔ Result Reporting</li>
+                </ul>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="carbun_footprint.png" alt="Carbon Footprint Analysis">
+                    <div class="project-overlay">
+                        <a href="Files/Carbon _FootPrint_Student.pbix" download class="project-btn">Live Dashboard</a>
+                        <a href="https://github.com/shrutijadhav49/Carbon_FootPrint_of_CollegeStudnets_Analysis" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                    </div>
+                </div>
+                <div class="project-tag">SUSTAINABILITY</div>
+                <h2>Carbon Footprint of College Students</h2>
+                <div class="project-tools">
+                    <span class="tool-badge">Excel</span>
+                    <span class="tool-badge">Power BI</span>
+                    <span class="tool-badge">Google Form</span>
+                    <span class="tool-badge">SQL</span>
+                    <span class="tool-badge">Python</span>
+                </div>
+                <p>Analyzes lifestyle-related data to estimate environmental impact generated by college students, studying daily habits and energy usage to understand carbon emissions.</p>
+                <ul>
+                    <li>✔ Carbon Emission Metrics</li>
+                    <li>✔ Lifestyle Impact</li>
+                    <li>✔ Visual Reports</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ================= CONTACT ================= -->
+<div id="contact">
+    <div class="container">
+        <h1 class="sub-title">Let's Connect</h1>
+        <div class="contact-row">
+            <!-- Left: Contact Cards -->
+            <div class="contact-left">
+                <a href="mailto:shrutisjadhav86@email.com" class="contact-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div><h3>Email</h3><p>shrutisjadhav86@email.com</p></div>
+                </a>
+                <a href="https://wa.me/918468958549" target="_blank" class="contact-card">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div><h3>WhatsApp</h3><p>Message me directly</p></div>
+                </a>
+                <a href="https://github.com/shrutijadhav49" target="_blank" class="contact-card">
+                    <i class="fa-brands fa-github"></i>
+                    <div><h3>GitHub</h3><p>View my repositories</p></div>
+                </a>
+                <a href="https://www.linkedin.com/in/shruti-jadhav-b981a7308" target="_blank" class="contact-card">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <div><h3>LinkedIn</h3><p>View my profile</p></div>
+                </a>
+                <a href="https://www.google.com/maps/place/Pune,+Maharashtra" target="_blank" class="contact-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div><h3>Location</h3><p>Pune, Maharashtra</p></div>
+                </a>
+            </div>
+            <!-- Right: Contact Form -->
+           <div class="contact-right">
+  <form id="contact-form">
+    <input type="hidden" name="access_key" value="404e9a2c-7f87-4648-82ad-1e0cbed62b72">
+    <input type="hidden" name="subject" value="New message from Portfolio Website">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="subject" placeholder="Subject">
+    <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn-primary">SEND MESSAGE</button>
+    <p id="form-msg" style="margin-top:12px; font-size:14px;"></p>
+  </form>
+</div>
+        </div>
+    </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<div class="copyright">
+    <div class="social-buttons-group">
+        <a href="https://www.linkedin.com/in/shruti-jadhav-b981a7308" target="_blank" class="social-btn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/shrutijadhav49" target="_blank" class="social-btn"><i class="fa-brands fa-github"></i></a>
+        <a href="https://wa.me/918468958549" target="_blank" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+    <p>© 2026 Shruti Jadhav | Data Analyst Portfolio</p>
+    <a href="#header" class="btn-primary"><i class="fa fa-arrow-up"></i> Back to Top</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
